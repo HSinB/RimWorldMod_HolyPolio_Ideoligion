@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <MemeDef>
+    <defName>HolyPolio_Meme</defName>
+    <label>sacred affliction</label>
+    <description>Those who endure the sacred condition are living vessels of grace. Caring for them uplifts the spirit of everyone in the community.</description>
+    <iconPath>UI/Memes/HolyPolio</iconPath>
+    <groupDef>Misc</groupDef>
+    <impact>1</impact>
+    <requireOne>
+      <li>
+        <li>HolyPolio_Precept</li>
+      </li>
+    </requireOne>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <li>r_ideoName(p=1)->[packName]</li>
+          <li>packName->Blessed Order</li>
+          <li>r_ideoAdjective(p=1)->Blessed</li>
+          <li>memeLeaderNoun->bearer</li>
+          <li>memeMoralist->caretaker</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+    <symbolPacks>
+      <li>
+        <ideoName>Sacred Order</ideoName>
+        <theme>endurance</theme>
+        <adjective>sacred</adjective>
+        <member>caretaker</member>
+      </li>
+    </symbolPacks>
+  </MemeDef>
+
+</Defs>

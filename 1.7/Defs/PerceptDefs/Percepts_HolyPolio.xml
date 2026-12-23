@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <IssueDef>
+    <defName>HolyPolio_Issue</defName>
+    <label>sacred affliction</label>
+    <iconPath>UI/Memes/HolyPolio</iconPath>
+  </IssueDef>
+
+  <PreceptDef>
+    <defName>HolyPolio_Precept</defName>
+    <issue>HolyPolio_Issue</issue>
+    <label>revered</label>
+    <description>Those who have legs withered embody divine transcendence.</description>
+    <impact>Low</impact>
+    <associatedMemes>
+      <li>HolyPolio_Meme</li>
+    </associatedMemes>
+    <requiredMemes>
+      <li>HolyPolio_Meme</li>
+    </requiredMemes>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>HolyPolio_Thought</thought>
+      </li>
+	  <li Class="PreceptComp_SituationalThought">
+        <thought>BeautifulPolioLegs_Thought</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+  
+
+</Defs>

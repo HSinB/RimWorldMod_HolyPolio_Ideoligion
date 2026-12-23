@@ -10,7 +10,7 @@ namespace HolyPolio
     {
         static HolyPolioStartup()
         {
-            Log.Message($"[HolyPolio] 1. DLL loaded successfully.");
+            Log.Message($"[HolyPolio] Initialize: DLL loaded successfully.");
         }
     } 
 
@@ -23,6 +23,32 @@ namespace HolyPolio
         static HolyPolioDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(HolyPolioDefOf));
+        }
+    }
+    public class ThoughtWorker_BeautifulPolioLegs : ThoughtWorker_Precept_Social
+    {
+        protected override ThoughtState ShouldHaveThought(Pawn p, Pawn otherPawn)
+        {
+            int polioLegsCnt = 0;
+            if (p == null || otherPawn == null || p == otherPawn)
+                return ThoughtState.Inactive;
+            foreach (Hediff hediff in otherPawn.health.hediffSet.hediffs)
+            {
+                if (hediff.def  ==  HolyPolioDefOf.PostPolioLeg )
+                    polioLegsCnt++;
+            }
+            if(polioLegsCnt == 2)
+            {
+                return ThoughtState.ActiveAtStage(1);
+            }
+            else if (polioLegsCnt == 1)
+            {
+                return ThoughtState.ActiveAtStage(0);
+            }
+            else
+            {
+                return ThoughtState.Inactive;
+            }
         }
     }
 

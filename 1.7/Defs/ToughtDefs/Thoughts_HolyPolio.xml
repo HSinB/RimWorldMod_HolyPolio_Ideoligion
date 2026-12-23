@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThoughtDef>
+    <defName>HolyPolio_Thought</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>HolyPolio.ThoughtWorker_HolyPolio</workerClass>
+    <validWhileDespawned>false</validWhileDespawned>
+    <stages>
+      <li>
+        <label>blessed presence</label>
+        <description>
+		  Someone in our community bears the sacred condition. Their presence inspires us all.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  
+  <ThoughtDef>
+    <defName>BeautifulPolioLegs_Thought</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>HolyPolio.ThoughtWorker_BeautifulPolioLegs</workerClass>
+    <validWhileDespawned>false</validWhileDespawned>
+    <stages>
+      <li>
+        <label>One leg withered</label>
+	    <description>
+		  The withered leg dangles with the grace.
+		</description>
+        <baseOpinionOffset>10</baseOpinionOffset>
+      </li>
+	  <li>
+        <label>Two legs both withered</label>
+	    <description>
+		  The useless legs stands as the miracle of splandor. Their lavish beauty is a testament to holiness.
+		</description>
+        <baseOpinionOffset>20</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>
