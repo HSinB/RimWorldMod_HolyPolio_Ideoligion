@@ -19,5 +19,6 @@
   </modDependencies>
   <loadAfter>
     <li>Ludeon.RimWorld.Ideology</li>
+	<li>Custom.PolioDisease</li>
   </loadAfter>
 </ModMetaData>
