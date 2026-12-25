@@ -8,10 +8,23 @@
     <validWhileDespawned>false</validWhileDespawned>
     <stages>
       <li>
-        <label>blessed presence</label>
-        <description>
-		  Someone in our community bears the sacred condition. Their presence inspires us all.</description>
+        <label>god's artistry bows humbly</label>
+        <description>someone within us bends low in devotion with every passing step</description>
         <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  
+  <ThoughtDef>
+    <defName>CrippledPolio_Thought</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>HolyPolio.ThoughtWorker_CrippledPolio</workerClass>
+    <validWhileDespawned>false</validWhileDespawned>
+    <stages>
+      <li>
+        <label>Have crippled in community</label>
+        <description>someone within us is a cripple</description>
+        <baseMoodEffect>-2</baseMoodEffect>
       </li>
     </stages>
   </ThoughtDef>
@@ -20,21 +33,41 @@
     <defName>BeautifulPolioLegs_Thought</defName>
     <thoughtClass>Thought_SituationalSocial</thoughtClass>
     <workerClass>HolyPolio.ThoughtWorker_BeautifulPolioLegs</workerClass>
-    <validWhileDespawned>false</validWhileDespawned>
+    <validWhileDespawned>true</validWhileDespawned>
     <stages>
       <li>
-        <label>One leg withered</label>
+        <label>a single divine brushstroke</label>
 	    <description>
 		  The withered leg dangles with the grace.
 		</description>
         <baseOpinionOffset>10</baseOpinionOffset>
       </li>
 	  <li>
-        <label>Two legs both withered</label>
-	    <description>
-		  The useless legs stands as the miracle of splandor. Their lavish beauty is a testament to holiness.
+        <label>the twin holy mark</label>
+	    <description>The floppy legs lavish beauty as a splendid testament.
 		</description>
         <baseOpinionOffset>20</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+  
+  <ThoughtDef>
+    <defName>CrookedPolioLegs_Thought</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>HolyPolio.ThoughtWorker_CrookedPolioLegs</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>a crooked leg</label>
+	    <description>The croooked polio leg looks ugly.</description>
+        <baseOpinionOffset>-10</baseOpinionOffset>
+      </li>
+	  <li>
+        <label>two crooked legs</label>
+	    <description>
+		  The crooked polio legs look ugly and scary.
+		</description>
+        <baseOpinionOffset>-20</baseOpinionOffset>
       </li>
     </stages>
   </ThoughtDef>

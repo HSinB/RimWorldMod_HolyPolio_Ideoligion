@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/PreceptDef[defName="IdeoRole_Leader" or defName="IdeoRole_Moralist"]/roleRequirements</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/PreceptDef[defName="IdeoRole_Leader" or defName="IdeoRole_Moralist"]/roleRequirements</xpath>
+      <value>
+        <li Class="HolyPolio.RoleRequirement_Hediff">
+          <hediff>PostPolioLeg</hediff>
+          <requiredMeme>HolyPolio</requiredMeme>
+          <labelKey>HolyPolio_RoleRequirement_Hediff</labelKey>
+        </li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/PreceptDef[defName="IdeoRole_Leader" or defName="IdeoRole_Moralist"]</xpath>
+      <value>
+        <roleRequirements>
+          <li Class="HolyPolio.RoleRequirement_Hediff">
+            <hediff>PostPolioLeg</hediff>
+            <requiredMeme>HolyPolio</requiredMeme>
+            <labelKey>HolyPolio_RoleRequirement_Hediff</labelKey>
+          </li>
+        </roleRequirements>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

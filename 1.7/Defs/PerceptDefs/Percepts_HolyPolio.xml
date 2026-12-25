@@ -14,10 +14,10 @@
     <description>Those who have legs withered embody divine transcendence.</description>
     <impact>Low</impact>
     <associatedMemes>
-      <li>HolyPolio_Meme</li>
+      <li>HolyPolio</li>
     </associatedMemes>
     <requiredMemes>
-      <li>HolyPolio_Meme</li>
+      <li>HolyPolio</li>
     </requiredMemes>
     <comps>
       <li Class="PreceptComp_SituationalThought">
